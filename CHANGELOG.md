@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.19.0](https://github.com/im-anishraj/arnio/compare/v1.18.0...v1.19.0) (2026-05-22)
+
+
+### Features
+
+* add ArFrame __getitem__ column selection ([#1022](https://github.com/im-anishraj/arnio/issues/1022)) ([d4dddb4](https://github.com/im-anishraj/arnio/commit/d4dddb4b337aba97206a272a9a4be68e9622c877))
+* **quality:** add exclude_columns support to DataQualityReport.to_dict ([13b55c6](https://github.com/im-anishraj/arnio/commit/13b55c66e3f7cb433cc7484dd86326b0c5e56a14))
+
+
+### Bug Fixes
+
+* **cleaning:** safely handle tuple mapping keys in replace_values ([#893](https://github.com/im-anishraj/arnio/issues/893)) ([56263ff](https://github.com/im-anishraj/arnio/commit/56263ff514878528d449b4de77a89a90097b46ed))
+* reject headers differing only by whitespace (fixes [#117](https://github.com/im-anishraj/arnio/issues/117)) ([63c5fe5](https://github.com/im-anishraj/arnio/commit/63c5fe5d990b25c9852995c838583800aa91a134))
+* reject headers differing only by whitespace (fixes [#117](https://github.com/im-anishraj/arnio/issues/117)) ([7d4b336](https://github.com/im-anishraj/arnio/commit/7d4b33623f0b9829dd411d85e047b3f3efbfa8af))
+
 ## [1.18.0](https://github.com/im-anishraj/arnio/compare/v1.17.1...v1.18.0) (2026-05-22)
 
 
