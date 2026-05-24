@@ -161,9 +161,8 @@ clean_df = df.arnio.clean([
     ("normalize_case", {"case_type": "lower"}),
     ("drop_duplicates",),
 ])
-
-report = clean_df.arnio.profile()
 ```
+report = clean_df.arnio.profile() supports both pipeline-based cleaning steps and keyword-based convenience operations such as `drop_duplicates=True`.
 ## Cross-field validation rules
 
 Pass a `rules` list to `Schema` for checks that span multiple columns.
@@ -625,10 +624,10 @@ If row-dropping behavior is intentional, pass
 `allow_row_count_change=True` when constructing `ArnioCleaner`.
 
 ```python
-cleaner = ArnioCleaner(
+cleaner = ar.ArnioCleaner(
     steps=[
-        ("drop_nulls",),
-        ("strip_whitespace",),
+        ("drop_missing", {"subset": ["revenue"]}),
+        ("normalize_case", {"case_type": "lower"}),
     ],
     allow_row_count_change=True,
 )
