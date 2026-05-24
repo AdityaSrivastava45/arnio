@@ -1,7 +1,6 @@
 <div align="center">
 
 <br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="final-icon-dark.svg">
   <img alt="Arnio" src="final-icon-light.svg" width="280">
